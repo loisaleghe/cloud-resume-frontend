@@ -1,0 +1,52 @@
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.heading,
+.visitorCounter {
+  text-align: center;
+}
+h4,
+ul,
+.row2 {
+  margin-top: 0;
+}
+h1,
+h3,
+.row1 {
+  margin-bottom: 0;
+}
+hr {
+  border: none;
+  height: 2px;
+  background-color: black;
+}
+.row {
+  display: flex;
+}
+.column {
+  flex: 50%;
+}
+.col2 {
+  text-align: right;
+}
+.ex {
+  font-size: large;
+}
+
+.card {
+  width: min(300px, 85vw);
+  margin: 0 auto;
+  padding: 24px 28px;
+  border: 2px solid #d4d9e5;
+  border-radius: 18px;
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
+}
+
+.card .row h3 {
+  margin-top: 0;
+}
